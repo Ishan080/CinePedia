@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | CinePedia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="topnav">
+    <a class="brand" href="index.html">CinePedia</a>
+    <nav class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="feedback.html">Feedback</a>
+    </nav>
+   </div>
+
+   <main class="page">
+    <h1 class="page-title">Rate the show</h1>
+    <p class="lead">Tell us how the site worked for you. It takes about a minute.</p>
+
+    <div class="ticket">
+        <form id="feedbackForm" class="ticket-main" novalidate>
+
+            <fieldset>
+                <legend>How was your visit?</legend>
+                <div class="stars" id="stars">
+                    <label><input type="radio" name="rating" value="1"><span>★</span></label>
+                    <label><input type="radio" name="rating" value="2"><span>★</span></label>
+                    <label><input type="radio" name="rating" value="3"><span>★</span></label>
+                    <label><input type="radio" name="rating" value="4"><span>★</span></label>
+                    <label><input type="radio" name="rating" value="5"><span>★</span></label>
+                </div>
+                <p class="error" id="ratingError" role="alert" hidden>Pick a star rating before you send.</p>
+            </fieldset>
+
+            <fieldset>
+                <legend>What did you come here for?</legend>
+                <div class="chips">
+                    <label><input type="checkbox" name="purpose" value="Find a specific movie"><span>Find a specific movie</span></label>
+                    <label><input type="checkbox" name="purpose" value="Browse popular movies"><span>Browse popular movies</span></label>
+                    <label><input type="checkbox" name="purpose" value="Pick something to watch tonight"><span>Pick something to watch tonight</span></label>
+                    <label><input type="checkbox" name="purpose" value="Just looking around"><span>Just looking around</span></label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Did search find your movie?</legend>
+                <div class="chips">
+                    <label><input type="radio" name="search" value="Yes, first try"><span>Yes, first try</span></label>
+                    <label><input type="radio" name="search" value="Almost"><span>Almost</span></label>
+                    <label><input type="radio" name="search" value="No"><span>No</span></label>
+                    <label><input type="radio" name="search" value="Didn't search"><span>Didn't search</span></label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Which genres should we show more of?</legend>
+                <div class="chips">
+                    <label><input type="checkbox" name="genre" value="Action"><span>Action</span></label>
+                    <label><input type="checkbox" name="genre" value="Comedy"><span>Comedy</span></label>
+                    <label><input type="checkbox" name="genre" value="Drama"><span>Drama</span></label>
+                    <label><input type="checkbox" name="genre" value="Horror"><span>Horror</span></label>
+                    <label><input type="checkbox" name="genre" value="Sci-Fi"><span>Sci-Fi</span></label>
+                    <label><input type="checkbox" name="genre" value="Animation"><span>Animation</span></label>
+                    <label><input type="checkbox" name="genre" value="Romance"><span>Romance</span></label>
+                    <label><input type="checkbox" name="genre" value="Documentary"><span>Documentary</span></label>
+                </div>
+            </fieldset>
+
+            <div class="field">
+                <label for="review">Your review</label>
+                <textarea id="review" name="review" rows="4" maxlength="300" placeholder="What worked, what didn't, what you'd add next"></textarea>
+                <span class="count" id="count">0 / 300</span>
+            </div>
+
+            <div class="field two">
+                <div>
+                    <label for="name">Name (optional)</label>
+                    <input type="text" id="name" name="name" autocomplete="name">
+                </div>
+                <div>
+                    <label for="email">Email (optional)</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Send feedback</button>
+        </form>
+
+        <div class="ticket-main thanks" id="thanks" hidden>
+            <h2>That's a wrap.</h2>
+            <p>Thanks<span id="thanksName"></span>. Your feedback is in, and your ticket is on the right.</p>
+            <ul id="summary" class="summary"></ul>
+            <a class="btn" href="index.html">Back to movies</a>
+        </div>
+
+        <aside class="stub" aria-live="polite">
+            <p class="admit">Admit one</p>
+            <p class="stub-stars" id="stubStars">☆☆☆☆☆</p>
+            <p class="stub-label" id="stubLabel">Not rated yet</p>
+            <p class="stub-no" id="stubNo">Feedback pass</p>
+        </aside>
+    </div>
+   </main>
+
+   <script src="feedback.js"></script>
+</body>
+</html>
