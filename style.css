@@ -11,12 +11,9 @@ body{
     font-family:sans-serif;
     margin: 8px;
 }
-
 h3{
     color: white;
 }
-
-
 .topnav{
     display: flex;
     align-items: center;
@@ -1067,9 +1064,9 @@ legend, .field > label, .field.two label{
 
 .similar-card img{
     width: 100%;
-    border-radius: 14px;
+    border-radius:14px;
     display: block;
-    margin-bottom: 8px;
+    margin-bottom:8px;
     transition: transform .25s;
 }
 
