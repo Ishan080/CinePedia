@@ -9,6 +9,7 @@ const status = document.getElementById('status')
 
 const id = new URLSearchParams(window.location.search).get('id')
 
+
 function el(tag, className, text) {
     const node = document.createElement(tag)
     if (className) node.className = className
