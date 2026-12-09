@@ -1,3 +1,4 @@
+
 const form = document.getElementById('feedbackForm')
 const thanks = document.getElementById('thanks')
 const stars = document.querySelectorAll('#stars input')
