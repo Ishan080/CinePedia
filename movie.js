@@ -9,14 +9,13 @@ const status = document.getElementById('status')
 
 const id = new URLSearchParams(window.location.search).get('id')
 
-function el(tag, className, text) {
+function el(tag, className, text){
     const node = document.createElement(tag)
     if (className) node.className = className
     if (text !== undefined && text !== null) node.textContent = text
     return node
 }
-
-function money(n) {
+function money(n){
     return n ? '$' + n.toLocaleString('en-US') : 'Not available'
 }
 
