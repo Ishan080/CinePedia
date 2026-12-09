@@ -16,6 +16,7 @@ h3{
     color: white;
 }
 
+
 .topnav{
     display: flex;
     align-items: center;
@@ -24,6 +25,9 @@ h3{
     background-color: #131720;
     padding: 10px;
 }
+
+
+
 
 .topnav a{
     display:block;
@@ -34,7 +38,6 @@ h3{
     font-size: 1.2rem;
     text-transform: uppercase;
 }
-
 .topnav .navlinks{
     display: flex;
     gap: 4px;
@@ -224,10 +227,15 @@ legend, .field > label, .field.two label{
     display: block;
 }
 
+
+
+
 .stars{
     display: flex;
     gap: 6px;
 }
+
+
 
 .stars label{
     cursor: pointer;

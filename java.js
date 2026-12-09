@@ -9,7 +9,9 @@ const search=document.getElementById('query')
 returnMovies(APILINK)
 function returnMovies(url) {
     fetch(url)
-        .then(res => res.json())
+       
+
+     .then(res => res.json())
         .then(function(data) {
             console.log(data.results);
 
